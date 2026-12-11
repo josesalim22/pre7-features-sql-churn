@@ -57,6 +57,10 @@ excluyen para no usar información del futuro (data leakage).
 
 ## Features generadas
 
+Recency, Frequency y Monetary forman el modelo **RFM**, un enfoque clásico de marketing
+para describir a los clientes según hace cuánto compraron, con qué frecuencia y cuánto
+gastaron. A estas tres se suma Trend, que mide si el gasto reciente sube o baja.
+
 | Feature | Lógica SQL | Por qué sirve para predecir churn |
 |---|---|---|
 | `recency_dias` | Días desde el último pedido hasta la fecha de corte (`date_diff`) | A más días sin comprar, mayor riesgo de abandono |
